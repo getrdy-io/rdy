@@ -72,7 +72,7 @@ blake2 = { version = "=0.10.6", default-features = false }
 # secret bytes, so every bump is reviewed by hand.
 scrypt = { version = "=0.11.0", default-features = false }
 ct-codecs = { version = "=1.1.8", default-features = false, features = ["std"] }
-getrandom = { version = "=0.4.3", default-features = false }
+getrandom = { version = "=0.4.4", default-features = false }
 # Test-only: signs synthetic specs the way stock minisign does, and generates property-test cases.
 minisign = { version = "=0.10.0", default-features = false }
 # 1.5 is the first release with a fixed seed (docs/plan/08-testing.md section 4).
